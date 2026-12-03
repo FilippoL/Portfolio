@@ -1,6 +1,6 @@
 {
   "username": "FilippoL",
-  "generatedAt": "2026-12-02T03:33:22.103Z",
+  "generatedAt": "2026-12-03T03:34:04.977Z",
   "totalContributions": 504,
   "totalCommits": 388,
   "totalPullRequests": 99,
@@ -9,10 +9,6 @@
   "currentStreak": 0,
   "longestStreak": 5,
   "days": [
-    {
-      "date": "2026-09-02",
-      "count": 0
-    },
     {
       "date": "2026-09-03",
       "count": 0
@@ -375,6 +371,10 @@
     },
     {
       "date": "2026-12-02",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
       "count": 0
     }
   ]
