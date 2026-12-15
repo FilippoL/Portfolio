@@ -1,18 +1,14 @@
 {
   "username": "FilippoL",
-  "generatedAt": "2026-12-14T03:34:44.461Z",
-  "totalContributions": 620,
-  "totalCommits": 466,
-  "totalPullRequests": 144,
+  "generatedAt": "2026-12-15T03:31:22.635Z",
+  "totalContributions": 637,
+  "totalCommits": 478,
+  "totalPullRequests": 149,
   "totalIssues": 1,
   "totalReviews": 6,
   "currentStreak": 0,
   "longestStreak": 5,
   "days": [
-    {
-      "date": "2026-09-14",
-      "count": 14
-    },
     {
       "date": "2026-09-15",
       "count": 27
@@ -375,6 +371,10 @@
     },
     {
       "date": "2026-12-14",
+      "count": 31
+    },
+    {
+      "date": "2026-12-15",
       "count": 0
     }
   ]
