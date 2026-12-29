@@ -1,0 +1,119 @@
+[
+  {
+    "direction": "right",
+    "skills": [
+      {
+        "name": "PyTorch",
+        "tooltip": "Deep learning framework",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg",
+        "iconAlt": "PyTorch"
+      },
+      {
+        "name": "TensorFlow",
+        "tooltip": "Machine learning platform",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg",
+        "iconAlt": "TensorFlow"
+      },
+      {
+        "name": "OpenCV",
+        "tooltip": "Computer vision library",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg",
+        "iconAlt": "OpenCV"
+      },
+      {
+        "name": "NumPy",
+        "tooltip": "Python data science",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg",
+        "iconAlt": "NumPy"
+      },
+      {
+        "name": "Neural Networks",
+        "tooltip": "Neural networks & deep learning",
+        "emoji": "🧠"
+      },
+      {
+        "name": "NLP",
+        "tooltip": "Natural language processing",
+        "emoji": "💬"
+      }
+    ]
+  },
+  {
+    "direction": "left",
+    "skills": [
+      {
+        "name": "DirectX",
+        "tooltip": "Microsoft graphics API",
+        "svgPath": "M11.5 0L0 3v18l11.5 3 11.5-3V3L11.5 0zm8.5 19.5l-8.5 2.219-8.5-2.219V4.5l8.5-2.219 8.5 2.219v15z"
+      },
+      {
+        "name": "OpenGL",
+        "tooltip": "Cross-platform graphics API",
+        "svgPath": "M20.026 3.503L12 0 3.974 3.503 0 12l3.974 8.497L12 24l8.026-3.503L24 12l-3.974-8.497zM12 4.5l6.513 2.831L12 10.162 5.487 7.331 12 4.5z"
+      },
+      {
+        "name": "Unity",
+        "tooltip": "Game engine",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg",
+        "iconAlt": "Unity"
+      },
+      {
+        "name": "Unreal",
+        "tooltip": "Game engine",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unrealengine/unrealengine-original.svg",
+        "iconAlt": "Unreal"
+      },
+      {
+        "name": "3D Rendering",
+        "tooltip": "3D rendering & modeling",
+        "emoji": "🎮"
+      },
+      {
+        "name": "Shaders",
+        "tooltip": "Shader programming",
+        "emoji": "✨"
+      }
+    ]
+  },
+  {
+    "direction": "right",
+    "skills": [
+      {
+        "name": "C++",
+        "tooltip": "Systems programming",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg",
+        "iconAlt": "C++"
+      },
+      {
+        "name": "Python",
+        "tooltip": "AI & scripting",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+        "iconAlt": "Python"
+      },
+      {
+        "name": "C#",
+        "tooltip": "Unity & .NET",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg",
+        "iconAlt": "C#"
+      },
+      {
+        "name": "JavaScript",
+        "tooltip": "Web development",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+        "iconAlt": "JavaScript"
+      },
+      {
+        "name": "Git",
+        "tooltip": "Version control",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+        "iconAlt": "Git"
+      },
+      {
+        "name": "VS Code",
+        "tooltip": "Code editor",
+        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg",
+        "iconAlt": "VSCode"
+      }
+    ]
+  }
+]

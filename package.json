@@ -4,9 +4,12 @@
   "private": true,
   "scripts": {
     "build": "eleventy",
-    "serve": "eleventy --serve"
+    "serve": "eleventy --serve",
+    "test": "eleventy && node scripts/check-site.mjs"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^2.0.1"
+    "@11ty/eleventy": "^2.0.1",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "@fontsource/sofia-sans-condensed": "^6.0.0"
   }
 }

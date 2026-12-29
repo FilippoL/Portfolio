@@ -1,0 +1,60 @@
+[
+  {
+    "year": 2021,
+    "type": "Master's Thesis",
+    "title": "NrPPG-NNET: An End to End Deep Learning Approach to Remote Heart Rate Estimation Through Spatial Temporal Representation",
+    "authors": "Filippo Maria Libardi",
+    "venue": "Utrecht University, November 2021",
+    "abstract": "Deep learning approach to remote heart rate estimation using spatial-temporal representations. Novel methodology for contactless cardiovascular monitoring through computer vision, eliminating the need for traditional touch sensors.",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/358575638"
+      },
+      {
+        "label": "PDF",
+        "url": "/Curriculum/papers/libardi_2021_nrppg.pdf"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/FilippoL/rppg-nn"
+      }
+    ]
+  },
+  {
+    "year": 2021,
+    "type": "Research Paper",
+    "title": "Visualising Language Bias Over Time Using Reddit Comment Data",
+    "authors": "Otto Mättas, Filippo Maria Libardi",
+    "venue": "Tallinn University of Technology, February 2021",
+    "abstract": "Novel approach to language bias visualization through temporal analysis of large-scale Reddit datasets. Introduces methodology for collecting and analyzing bias scores from text corpora using word embeddings.",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/349350185"
+      },
+      {
+        "label": "PDF",
+        "url": "/Curriculum/papers/mattas_libardi_2021_bias.pdf"
+      }
+    ]
+  },
+  {
+    "year": 2020,
+    "type": "Research Paper",
+    "title": "The Rise of Decentralised Systems",
+    "authors": "Filippo Maria Libardi",
+    "venue": "April 2020",
+    "abstract": "Examines decentralized systems as solutions to privacy policy challenges. Presents ethical dilemmas in modern computing and proposes decentralized architectures as ethically supportive alternatives.",
+    "links": [
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/349339676"
+      },
+      {
+        "label": "PDF",
+        "url": "/Curriculum/papers/libardi_2020_decentralised.pdf"
+      }
+    ]
+  }
+]

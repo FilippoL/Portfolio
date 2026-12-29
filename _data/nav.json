@@ -1,11 +1,42 @@
 [
-  { "label": "About", "href": "/about/", "type": "page" },
-  { "label": "Employment", "href": "/#employment", "type": "section" },
-  { "label": "Projects", "href": "/#projects", "type": "section" },
-  { "label": "Publications", "href": "/#publications", "type": "section" },
-  { "label": "Personal Projects", "href": "/#currently-working", "type": "section" },
-  { "label": "Skills", "href": "/#skills", "type": "section" },
-  { "label": "Articles", "href": "/articles/", "type": "page" },
-  { "label": "Contact", "href": "/#contact", "type": "section" },
-  { "label": "GitHub Profile", "href": "https://github.com/FilippoL", "type": "external" }
+  {
+    "label": "Home",
+    "href": "/",
+    "type": "page"
+  },
+  {
+    "label": "Projects",
+    "href": "/projects/",
+    "type": "page",
+    "color": "#f0605f",
+    "description": "What I have been building lately, and how each one was put together."
+  },
+  {
+    "label": "Play",
+    "href": "/play/",
+    "type": "page",
+    "color": "#ff8a3d",
+    "description": "Games and small tools of mine that run right here in the browser."
+  },
+  {
+    "label": "Articles",
+    "href": "/articles/",
+    "type": "page",
+    "color": "#f2b632",
+    "description": "Thoughts on AI, graphics programming, and engineering."
+  },
+  {
+    "label": "Research",
+    "href": "/research/",
+    "type": "page",
+    "color": "#7fa2ff",
+    "description": "Papers on contactless health monitoring, language bias and decentralised systems."
+  },
+  {
+    "label": "About",
+    "href": "/about/",
+    "type": "page",
+    "color": "#3fb556",
+    "description": "A little more about me, what I do, and what I get up to off screen."
+  }
 ]

@@ -1,6 +1,8 @@
 node_modules
 _site
 docs
+scripts
+.claude
 README.md
 .github
 Curriculum/papers

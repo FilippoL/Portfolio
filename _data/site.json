@@ -1,0 +1,124 @@
+{
+  "name": "Filippo Maria Libardi",
+  "title": "Filippo Libardi - CTO of Pecus Chain, AI Researcher",
+  "description": "Filippo Libardi, CTO of Pecus Chain. MSc in Artificial Intelligence specializing in computer vision, deep learning, and game development.",
+  "url": "https://filippolibardi.co.uk",
+  "tagline": "Engineering solutions the world is missing",
+  "subtitle": "MSc Artificial Intelligence • Utrecht University",
+  "typingPhrases": [
+    "CTO at Pecus Chain",
+    "AI Researcher & Graphics Programmer",
+    "Deep Learning Enthusiast",
+    "Custom Engine Developer",
+    "Computer Vision Specialist",
+    "Procedural Generation Explorer"
+  ],
+  "intro": "I'm CTO of <a href=\"https://pecuschain.com/\" target=\"_blank\" rel=\"noopener\">Pecus Chain</a>, and an AI researcher and software engineer specializing in <button type=\"button\" class=\"spark\" data-shape=\"eye\">computer vision</button>, <button type=\"button\" class=\"spark\" data-shape=\"net\">deep learning</button>, and <button type=\"button\" class=\"spark\" data-shape=\"cube\">graphics programming</button>.",
+  "introLink": {
+    "url": "/about/",
+    "label": "More about me"
+  },
+  "heroLinks": [
+    {
+      "label": "View Projects",
+      "url": "/projects/"
+    },
+    {
+      "label": "Download CV",
+      "url": "/Curriculum/CV.pdf"
+    }
+  ],
+  "email": "pippo.libardi@gmail.com",
+  "cvUrl": "/Curriculum/CV.pdf",
+  "githubUsername": "FilippoL",
+  "socials": [
+    {
+      "label": "Email",
+      "url": "mailto:pippo.libardi@gmail.com",
+      "text": "pippo.libardi@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/FilippoL",
+      "text": "github.com/FilippoL"
+    },
+    {
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Filippo-Libardi",
+      "text": "ResearchGate Profile"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/filippo-libardi",
+      "text": "LinkedIn Profile"
+    }
+  ],
+  "sections": {
+    "roles": {
+      "title": "Current Roles",
+      "subtitle": "Driving AI products in health-tech as CTO"
+    },
+    "projects": {
+      "title": "Featured Projects",
+      "subtitle": "A selection of academic research and engineering work",
+      "moreLink": {
+        "url": "https://github.com/FilippoL",
+        "label": "View All Projects on GitHub"
+      }
+    },
+    "publications": {
+      "title": "Academic Publications",
+      "subtitle": "Research contributions in AI, computer vision, and ethical computing",
+      "moreLink": {
+        "url": "https://www.researchgate.net/profile/Filippo-Libardi/research",
+        "label": "View Full ResearchGate Profile"
+      }
+    },
+    "activity": {
+      "title": "Personal Projects",
+      "subtitle": "Recent personal work and GitHub activity"
+    },
+    "skills": {
+      "title": "Skills & Technologies",
+      "subtitle": "Technical expertise across AI, graphics programming, and software engineering"
+    },
+    "contact": {
+      "title": "Get In Touch",
+      "subtitle": "Let's connect and discuss opportunities"
+    }
+  },
+  "contactForm": {
+    "action": "https://formspree.io/f/mdagpjny",
+    "next": "https://filippolibardi.co.uk/about/?success=true#contact",
+    "placeholders": {
+      "name": "Your Name",
+      "_replyto": "Your Email",
+      "_subject": "Subject",
+      "message": "Your Message"
+    },
+    "submit": "Send Message",
+    "sending": "Sending...",
+    "sent": "✓ Sent Successfully!",
+    "success": "✓ Your message has been sent! I'll get back to you soon.",
+    "successRedirect": "✓ Message sent successfully! Thank you for getting in touch.",
+    "failed": "✗ Failed - Try Again",
+    "error": "✗ Something went wrong. Please try again or email me directly."
+  },
+  "footer": {
+    "copyright": "© 2026 Filippo Maria Libardi.",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/FilippoL"
+      },
+      {
+        "label": "ResearchGate",
+        "url": "https://www.researchgate.net/profile/Filippo-Libardi"
+      },
+      {
+        "label": "CV",
+        "url": "/Curriculum/CV.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "dark-light",
+    "title": "Dark Light",
+    "description": "Made at Global Game Jam 2016: a maze with invisible walls that you only see in the waves of the stones you throw.",
+    "kind": "Original",
+    "topics": [
+      "Game",
+      "JavaScript"
+    ],
+    "repo": "https://github.com/FilippoL/DarkLight",
+    "year": 2016
+  },
+  {
+    "slug": "room-planner",
+    "title": "Space Planner",
+    "description": "From my games development bachelor: a tool to organise a space, when I wanted to build something useful rather than playful.",
+    "kind": "Original",
+    "topics": [
+      "Tool",
+      "JavaScript"
+    ],
+    "repo": "https://github.com/FilippoL/RoomPlanner",
+    "year": 2017
+  },
+  {
+    "slug": "palestra",
+    "title": "Palestra",
+    "description": "A recent one, unlike the rest of this page: my workout tracker, with plans, sets, rest timers and history.",
+    "kind": "Original",
+    "topics": [
+      "App",
+      "JavaScript"
+    ],
+    "repo": "https://github.com/FilippoL/palestra",
+    "year": 2026
+  },
+  {
+    "slug": "bubble-splitter",
+    "title": "Bubble Splitter",
+    "description": "A very old remake of Bubble Trouble, first written in C++ with SDL2 and ported here to the browser.",
+    "kind": "Port",
+    "topics": [
+      "Game",
+      "from C++ and SDL"
+    ],
+    "repo": "https://github.com/FilippoL/BubbleShooter",
+    "year": 2017
+  },
+  {
+    "slug": "slipstream",
+    "title": "Slipstream",
+    "description": "A very old two-player take on Tron, first written in C++ on plain OpenGL.",
+    "kind": "Port",
+    "topics": [
+      "Game",
+      "from C++ and OpenGL"
+    ],
+    "repo": "https://github.com/FilippoL/MultiplayerTron",
+    "year": 2017
+  },
+  {
+    "slug": "dead-lane",
+    "title": "Dead Lane",
+    "description": "A very old game inspired by Zombie Highway, first written in C++ with DirectX 11.",
+    "kind": "Port",
+    "topics": [
+      "Game",
+      "from C++ and DirectX 11"
+    ],
+    "repo": "https://github.com/FilippoL/ZombieHolocaust",
+    "year": 2017
+  },
+  {
+    "slug": "hilltop",
+    "title": "Hilltop",
+    "description": "A very old Unity sniping game made for an AI for Games course, built around steering behaviours.",
+    "kind": "Port",
+    "topics": [
+      "Game",
+      "from C# and Unity"
+    ],
+    "repo": "https://github.com/FilippoL/UnityHuntingGame",
+    "year": 2018
+  },
+  {
+    "slug": "five-by-five",
+    "title": "Five by Five",
+    "description": "A very old shooter for the BBC micro:bit, played on twenty-five lights and steered by tilting the board.",
+    "kind": "Port",
+    "topics": [
+      "Game",
+      "from MicroPython"
+    ],
+    "repo": "https://github.com/FilippoL/MicroBitShooter",
+    "year": 2017
+  }
+]
