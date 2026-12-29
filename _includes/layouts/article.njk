@@ -1,11 +1,8 @@
 ---
 layout: base.njk
-navIndicator: Articles
+detail: true
+section: Articles
+sectionUrl: /articles/
+kind: Essay
 ---
-<article class="wrapper article-post">
-    <div class="container">
-        <p class="article-meta"><a href="/articles/">&larr; All articles</a> &middot; {{ page.date | readableDate }}</p>
-        <h1>{{ title }}</h1>
-        {{ content | safe }}
-    </div>
-</article>
+{% include "partials/post.njk" %}

@@ -1,0 +1,48 @@
+---
+layout: base.njk
+title: Projects - Filippo Libardi
+description: Recent personal projects by Filippo Libardi and how each one was built.
+permalink: /projects/
+section: Projects
+sectionUrl: /projects/
+---
+{% from "partials/row.njk" import row %}
+<h1 class="sr">Projects</h1>
+<ul class="list">
+{#- one list, newest year first: write-ups, then older academic and game work from _data/archive.json #}
+{% set n = 0 %}
+{% for y in range(2026, 2016, -1) %}
+{% for post in collections.work %}{% if (post.date | isoDate | truncate(4, true, "")) == y %}
+{{ row({ url: post.url, title: post.data.title, text: post.data.description, meta: [post.data.topics | join(" / "), y, post.data.kind], slug: post.fileSlug, image: post.data.cover }, n) }}
+{% set n = n + 1 %}{% endif %}{% endfor %}
+{% for p in archive %}{% if p.year == y %}
+{{ row({ url: p.overlay.url, external: true, title: p.title, text: p.description, meta: [p.tags | join(" / "), y, "Older work"], slug: p.title, image: p.image, links: p.links }, n) }}
+{% set n = n + 1 %}{% endif %}{% endfor %}
+{% endfor %}
+</ul>
+<section class="activity" id="github-activity">
+    <div class="section-head">
+        <h2>{{ site.sections.activity.title }}</h2>
+        <p>{{ site.sections.activity.subtitle }}</p>
+    </div>
+    <div>
+    {% if githubActivity.days.length > 0 %}
+        <p>$ git log --since="{{ githubActivity.days.length }} days ago" --oneline | wc -l &nbsp;<strong>{{ githubActivity.totalContributions }}</strong></p>
+        <div class="heatmap" role="img" aria-label="GitHub contribution activity for the last {{ githubActivity.days.length }} days">
+            {% for day in githubActivity.days %}<span class="b{{ day.count | contributionBucket }}" style="--i:{{ loop.index0 }}" title="{{ day.count }} contribution{% if day.count != 1 %}s{% endif %} on {{ day.date }}"></span>{% endfor %}
+        </div>
+        <ul class="facts">
+            <li>{{ githubActivity.totalCommits }} commit{% if githubActivity.totalCommits != 1 %}s{% endif %}</li>
+            <li>{{ githubActivity.totalPullRequests }} PR{% if githubActivity.totalPullRequests != 1 %}s{% endif %}</li>
+            <li>{% if githubActivity.currentStreak > 0 %}🔥 {{ githubActivity.currentStreak }}-day streak{% else %}no active streak right now{% endif %}</li>
+            <li>longest streak: {{ githubActivity.longestStreak }} day{% if githubActivity.longestStreak != 1 %}s{% endif %}</li>
+            <li><a href="https://github.com/{{ site.githubUsername }}" target="_blank" rel="noopener">Full profile →</a></li>
+        </ul>
+        <p class="small">Snapshot generated {{ githubActivity.generatedAt | isoDateTime }} · refreshes daily via GitHub Actions</p>
+    {% else %}
+        <p>$ git log --oneline</p>
+        <p>No snapshot yet — the daily GitHub Action hasn't run. <a href="https://github.com/{{ site.githubUsername }}" target="_blank" rel="noopener">Check the profile directly</a>.</p>
+    {% endif %}
+        <p><a class="boxed" href="{{ site.sections.projects.moreLink.url }}" target="_blank" rel="noopener">{{ site.sections.projects.moreLink.label }} <span aria-hidden="true">→</span></a></p>
+    </div>
+</section>

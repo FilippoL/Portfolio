@@ -1,0 +1,5 @@
+{% from "partials/cover.njk" import cover as coverArt %}
+<div class="hero-cover">{{ coverArt(page.fileSlug, cover, title) }}</div>
+<article class="prose">
+{{ content | safe }}
+</article>

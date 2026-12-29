@@ -1,0 +1,11 @@
+<aside class="side info" aria-label="Details">
+    <a class="back" href="{{ sectionUrl }}" aria-label="Back to {{ section }}">←</a>
+    <h1>{{ title }}</h1>
+    <div class="info-body">
+        {% if topics %}<p class="mono-label">{{ topics | join(" / ") }}</p>{% endif %}
+        <p class="mono-label info-facts"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time><span>{{ kind }}</span></p>
+        <p>{{ description }}</p>
+        {% if launch %}<p><a class="boxed" href="{{ launch }}">{{ launchLabel }} <span aria-hidden="true">→</span></a></p>{% endif %}
+        {% if repo %}<p><a class="boxed" href="{{ repo }}" target="_blank" rel="noopener">View repository <span aria-hidden="true">→</span></a></p>{% endif %}
+    </div>
+</aside>

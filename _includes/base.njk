@@ -4,62 +4,94 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="{{ description }}">
-    <meta name="author" content="Filippo Maria Libardi">
-    <title>{{ title }}</title>
+    <meta name="author" content="{{ site.name }}">
+    <title>{{ title }}{% if detail %} - Filippo Libardi{% endif %}</title>
     <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/modern.css">
+    <link rel="preload" href="/assets/fonts/sofia-sans-condensed-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/ibm-plex-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/site.css">
+    <script>
+        document.documentElement.classList.add('js');
+        try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light'; } catch (e) {}
+    </script>
 </head>
-<body>
-    <nav id="site-nav">
-        <div class="container">
-            <a href="/" class="logo">FL</a>
-            <span id="nav-indicator" class="nav-indicator">{{ navIndicator }}</span>
-            <div class="nav-controls">
-                <button id="palette-trigger" class="palette-trigger" aria-label="Open navigation (Cmd+K)">⌘K</button>
-                <button id="theme-toggle" aria-label="Toggle dark/light mode">
-                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-                    </svg>
-                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-                    </svg>
-                </button>
+{%- macro slant() %}<svg class="slant" viewBox="0 0 70 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 70 60"/></svg>{% endmacro %}
+<body class="{% if detail %}is-detail{% elif page.url == '/' %}is-home{% elif page.url == '/about/' %}is-about{% endif %}">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="frame">
+        <header class="tabs">
+            <a class="tab tab-logo" href="/" aria-label="{{ site.name }}, home">
+                <svg class="monogram" viewBox="0 0 36 36" aria-hidden="true"><path d="M3 3h20v7H10v5h9v7h-9v11H3zM26 3h7v30H13v-7h13z"/></svg>
+                {{ slant() }}
+            </a>
+            {% if section %}
+            <div class="tab{% if detail %} tab-parent{% endif %}">
+                <a class="tab-name" href="{{ sectionUrl }}">{{ section }}</a>
+                <a class="tab-close" href="/" aria-label="Close {{ section }}, back to home"><span aria-hidden="true">×</span></a>
+                {{ slant() }}
             </div>
-        </div>
-    </nav>
+            {% endif %}
+            {% if detail %}
+            <div class="tab">
+                <span class="tab-name">{{ title }}</span>
+                <a class="tab-close" href="{{ sectionUrl }}" aria-label="Close, back to {{ section }}"><span aria-hidden="true">×</span></a>
+                {{ slant() }}
+            </div>
+            {% endif %}
+        </header>
 
-    <div id="command-palette" class="command-palette" hidden>
-        <div class="command-palette-backdrop"></div>
-        <div class="command-palette-panel" role="dialog" aria-modal="true" aria-label="Site navigation">
-            <input type="text" id="command-palette-input" class="command-palette-input" placeholder="Jump to..." autocomplete="off">
-            <ul id="command-palette-results" class="command-palette-results"></ul>
+        <div class="controls">
+            <button id="theme-toggle" type="button" aria-label="Toggle dark/light mode">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+            </button>
         </div>
+
+        {% if detail %}
+        {% include "partials/info.njk" %}
+        {% else %}
+        <aside class="side">
+            <div class="menu-bar">
+                <span>Menu</span>
+                <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu"></button>
+            </div>
+            <div class="menu" id="site-menu">
+                <nav aria-label="Main">
+                    <ul>
+                        {% for item in nav %}{% if item.type == "page" %}
+                        <li>
+                            <a class="nav-row" href="{{ item.href }}"{% if item.color %} style="--hue:{{ item.color }}"{% endif %}{% if page.url == item.href %} aria-current="page"{% endif %}>
+                                <span class="nav-label">{{ item.label }}</span>
+                                {% if item.description %}<span class="nav-more" aria-hidden="true"><span><span>{{ item.description }}</span></span></span>{% endif %}
+                                <span class="box-arrow" aria-hidden="true">→</span>
+                            </a>
+                        </li>
+                        {% endif %}{% endfor %}
+                    </ul>
+                </nav>
+                <a class="talk" href="/about/#contact">
+                    <span>Have a project, a job or an idea in mind? <em>Let’s talk</em></span>
+                    <span class="box-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </aside>
+        {% endif %}
+
+        <main id="main" tabindex="-1">
+            {{ content | safe }}
+            {% if page.url != "/" %}
+            <footer class="foot">
+                <span>{{ site.footer.copyright | safe }}</span>
+                {% for link in site.footer.links %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
+                {% endfor %}
+            </footer>
+            {% endif %}
+        </main>
+
+        {% if page.url == "/" %}
+        <div class="wordmark" aria-hidden="true"><span>FIL</span><i></i><span>LIB</span></div>
+        {% endif %}
     </div>
-    <script type="application/json" id="nav-data">{{ nav | dump | safe }}</script>
 
-    <canvas id="particle-canvas"></canvas>
-
-    <main>
-        {{ content | safe }}
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Filippo Maria Libardi.</p>
-            <p class="footer-links">
-                <a href="https://github.com/FilippoL" target="_blank">GitHub</a> •
-                <a href="https://www.researchgate.net/profile/Filippo-Libardi" target="_blank">ResearchGate</a> •
-                <a href="/Curriculum/CV.pdf" target="_blank">CV</a>
-            </p>
-        </div>
-    </footer>
-
-    <script src="/assets/js/portfolio.js"></script>
-    <script src="/assets/js/command-palette.js"></script>
-    <script src="/assets/js/scroll-spy.js"></script>
-    <script src="/assets/js/github-heatmap.js"></script>
+    <script src="/assets/js/site.js" defer></script>
 </body>
 </html>

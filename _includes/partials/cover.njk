@@ -1,0 +1,27 @@
+{#- Real cover if there is one, else an SVG whose shapes depend only on the slug -#}
+{% macro cover(slug, src, alt) %}
+{%- if src -%}
+<img src="{{ src }}" alt="{{ alt }}" loading="lazy">
+{%- else -%}
+{%- set palettes = [
+    ["#2f9fe0", "#ffffff", "#f3a6ee"], ["#f28a3c", "#f7d774", "#7a3db8"], ["#e8e4d8", "#e83f3f", "#2456c9"],
+    ["#5b3fa8", "#f3736e", "#f6c945"], ["#178f7d", "#f1ecd9", "#f28a3c"], ["#f3a0bd", "#c9322f", "#f1ecd9"]
+] -%}
+{%- set r = (slug | slugHash) % 2147483646 + 1 -%}
+{%- set colors = palettes[r % 6] -%}
+<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path fill="{{ colors[0] }}" d="M0 0h400v400H0z"/>
+{%- for y in range(4) %}{% for x in range(4) -%}
+{%- set r = (r * 16807) % 2147483647 -%}
+{%- set shape = (r // 64) % 7 -%}
+{%- set fill = [colors[1], colors[2], "#222"][(r // 1024) % 3] -%}
+<g transform="translate({{ x * 100 }} {{ y * 100 }}) rotate({{ ((r // 8192) % 4) * 90 }} 50 50)" fill="{{ fill }}">
+{%- if shape < 2 %}<path d="M0 0h100A100 100 0 0 1 0 100z"/>
+{%- elif shape == 2 %}<path d="M0 0h100L0 100z"/>
+{%- elif shape == 3 %}<circle cx="50" cy="50" r="50"/>
+{%- elif shape == 4 %}<path d="M0 0h100v14H0zM0 29h100v14H0zM0 58h100v14H0zM0 87h100v13H0z"/>
+{%- elif shape == 5 %}<path d="M0 50a50 50 0 0 1 100 0z"/>{% endif -%}
+</g>
+{%- endfor %}{% endfor -%}
+</svg>
+{%- endif -%}
+{% endmacro %}

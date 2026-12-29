@@ -1,0 +1,19 @@
+---
+layout: base.njk
+title: Research - Filippo Libardi
+description: Research contributions in AI, computer vision, and ethical computing.
+permalink: /research/
+section: Research
+sectionUrl: /research/
+---
+{% from "partials/row.njk" import row %}
+<h1 class="sr">{{ site.sections.publications.title }}</h1>
+<ul class="list">
+{% for p in publications %}
+{{ row({ url: p.links[0].url, external: true, title: p.title, text: p.abstract, meta: [p.authors, p.venue, p.year, p.type], slug: p.title, action: p.links[0].label, links: p.links }, loop.index0) }}
+{% endfor %}
+</ul>
+<div class="pad">
+    <p>{{ site.sections.publications.subtitle }}</p>
+    <p><a class="boxed" href="{{ site.sections.publications.moreLink.url }}" target="_blank" rel="noopener">{{ site.sections.publications.moreLink.label }} <span aria-hidden="true">→</span></a></p>
+</div>

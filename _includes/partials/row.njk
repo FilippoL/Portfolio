@@ -1,0 +1,16 @@
+{% from "partials/cover.njk" import cover %}
+{#- item: url, title, text, meta[] (first entry may be a list), slug, image, action, links[] -#}
+{% macro row(item, index) %}
+<li class="row{% if item.links %} row-rich{% endif %}" style="--i:{{ index }}">
+    <div class="row-text">
+        <h2><a href="{{ item.url }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}>{{ item.title }}</a></h2>
+        <div class="row-more"><div>
+            <p>{{ item.text }}</p>
+            {% if item.links %}<p class="row-links">{% for link in item.links %}<a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>{% endfor %}</p>{% endif %}
+        </div></div>
+    </div>
+    <div class="row-meta">{% for m in item.meta %}{% if m %}<p>{{ m }}</p>{% endif %}{% endfor %}</div>
+    <div class="row-media">{{ cover(item.slug, item.image, "") }}</div>
+    {% if item.launch %}<a class="enter" href="{{ item.launch }}">{{ item.action }} <span aria-hidden="true">→</span></a>{% else %}<span class="enter" aria-hidden="true">{{ item.action or "Enter" }} <span>→</span></span>{% endif %}
+</li>
+{% endmacro %}
