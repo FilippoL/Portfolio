@@ -42,7 +42,6 @@ Content & Projects: © 2026 Filippo Maria Libardi
 
 ## 👤 Contact
 
-- **Email**: pippo.libardi@gmail.com
 - **GitHub**: [@FilippoL](https://github.com/FilippoL)
 - **ResearchGate**: [Filippo Libardi](https://www.researchgate.net/profile/Filippo-Libardi)
 - **LinkedIn**: [Filippo Libardi](https://linkedin.com/in/filippo-libardi)
