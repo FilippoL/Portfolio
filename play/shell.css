@@ -1,0 +1,43 @@
+@font-face { font-family: "Sofia Sans Condensed"; font-weight: 700; font-display: swap; src: url(/assets/fonts/sofia-sans-condensed-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 400; font-display: swap; src: url(/assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2"); }
+
+:root { --bg: #111; --fg: #f4f1ea; --dim: #aaa69d; --hue: #f2b632; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--fg); font: 15px/1.5 "IBM Plex Mono", monospace; }
+
+.top { display: flex; align-items: center; gap: 16px; padding: 8px 14px; border-bottom: 1px solid #444; }
+.top h1 { flex: 1; margin: 0; font: 700 26px/1.1 "Sofia Sans Condensed", sans-serif; text-transform: uppercase; }
+.top a { color: inherit; padding: 8px 0; white-space: nowrap; }
+
+button { font: inherit; color: var(--fg); background: #222; border: 1px solid #777; padding: 9px 14px; cursor: pointer; touch-action: manipulation; }
+button:hover { border-color: var(--hue); }
+button[aria-pressed="true"], .menu .main { background: var(--hue); color: #111; border-color: var(--hue); }
+:focus-visible { outline: 3px solid var(--hue); outline-offset: 2px; }
+.menu .main:focus-visible { outline-color: #fff; }
+
+main { max-width: 1100px; margin: 0 auto; }
+.stage { position: relative; margin: 0 auto; width: min(100%, calc((100vh - 130px) * var(--ratio, 1.333))); }
+.stage canvas { display: block; width: 100%; height: auto; background: #000; touch-action: none; user-select: none; -webkit-user-select: none; }
+
+.menu { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; padding: 12px; text-align: center; background: rgb(0 0 0 / .72); overflow: auto; }
+.menu h2 { margin: 0; font: 700 clamp(28px, 6vw, 56px)/1 "Sofia Sans Condensed", sans-serif; text-transform: uppercase; }
+.menu p { margin: 0; max-width: 52ch; }
+.menu .choices { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+
+.touch { display: none; justify-content: space-between; gap: 8px; padding: 10px 14px; user-select: none; -webkit-user-select: none; touch-action: none; }
+.touch div { display: flex; gap: 8px; }
+.touch button { min-width: 60px; min-height: 56px; touch-action: none; }
+@media (pointer: coarse) { .touch { display: flex; } }
+
+.about { padding: 12px 14px 32px; max-width: 80ch; color: var(--dim); }
+.about a, .about b { color: var(--fg); font-weight: 400; }
+.about p { margin: 0 0 8px; }
+
+/* phones: let the menu grow past a short canvas */
+@media (max-width: 640px) {
+  .top { gap: 8px; padding: 6px 10px; }
+  .top h1 { font-size: 20px; }
+  .top button { padding: 9px; }
+  .menu { position: static; background: none; padding: 18px 14px; }
+}

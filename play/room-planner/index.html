@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Draw a room to scale, add a door and furniture, and download the plan.">
+    <title>Space Planner - Play - Filippo Libardi</title>
+    <link rel="stylesheet" href="Room_Style.css">
+  </head>
+
+  <body>
+    <header id="navbar">
+      <a id="document" href="https://github.com/FilippoL/RoomPlanner/tree/gh-pages/Documentation" target="_blank" rel="noopener">
+        <img id="docbutton" src="pic/document.png" alt="Documentation">
+      </a>
+      <h1>Space Planner</h1>
+      <a id="download" href="#" role="button">
+        <img id="downbutton" src="pic/downloadit.png" alt="Download the plan as an image">
+      </a>
+    </header>
+
+    <div id="tools">
+      <a href="/play/" style="position:static;z-index:40;;padding:8px 12px;background:#111;color:#fff;border:1px solid #777;font:15px/1.3 monospace;text-decoration:none">&larr; Play</a>
+      <p id="hint" role="status"></p>
+      <button type="button" id="accept" hidden>Use this size</button>
+      <button type="button" id="resize" hidden>Choose again</button>
+      <button type="button" id="bigger" disabled>Bigger +</button>
+      <button type="button" id="smaller" disabled>Smaller &minus;</button>
+      <button type="button" id="remove" disabled>Remove</button>
+      <button type="button" id="undo" disabled>Undo</button>
+      <button type="button" id="restart">Start over</button>
+    </div>
+
+    <main id="content">
+      <canvas id="room_edit" width="1500" height="700" tabindex="0" aria-label="Room plan on the left, furniture catalogue on the right">
+        Sorry your browser doesn't seem to support Canvas HTML5 element. Try upgrade it or change browser.
+      </canvas>
+    </main>
+
+    <script src="My_Room_Planner.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Split the bouncing bubbles before they land on you.">
+<title>Bubble Splitter - Play - Filippo Libardi</title>
+<link rel="icon" href="/images/favicon.ico">
+<link rel="stylesheet" href="/play/shell.css">
+</head>
+<body>
+<header class="top">
+<a href="/play/">&larr; Play</a>
+<h1>Bubble Splitter</h1>
+<button type="button" id="mute" aria-pressed="false">Mute</button>
+<button type="button" id="pause">Pause</button>
+</header>
+<main>
+<div class="stage" style="--ratio:1.333">
+<canvas width="1024" height="768" tabindex="0" aria-label="Bubble Splitter game screen"></canvas>
+<div class="menu"></div>
+</div>
+<div class="touch" role="group" aria-label="Touch controls"><div><button type="button" data-key="ArrowLeft" aria-label="Left">&#9664;</button><button type="button" data-key="ArrowRight" aria-label="Right">&#9654;</button></div><div><button type="button" data-key="Space" aria-label="Fire">Fire</button></div></div>
+<div class="about">
+<p><b>&larr; &rarr;</b> or <b>A D</b> move, <b>Space</b> fires, <b>P</b> pauses.</p>
+<p>Normal: clear every bubble before the time bar runs out. Time left and lives left make the score. A hit costs a life and starts the round again.</p>
+<p>Arcade: one life and bubbles that never stop splitting. The score is how many are alive when one gets you, times 85.</p>
+<p>Browser port of <a href="https://github.com/FilippoL/BubbleShooter">BubbleShooter</a>. The code and all the graphics here are new; no art or sound from the original is used. Scores stay in your browser.</p>
+</div>
+</main>
+<script src="/play/shell.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

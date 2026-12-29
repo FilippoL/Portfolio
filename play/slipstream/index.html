@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A split-screen chase: win by touching the light trail of the other rider.">
+<title>Slipstream - Play - Filippo Libardi</title>
+<link rel="icon" href="/images/favicon.ico">
+<link rel="stylesheet" href="/play/shell.css">
+</head>
+<body>
+<header class="top">
+<a href="/play/">&larr; Play</a>
+<h1>Slipstream</h1>
+<button type="button" id="mute" aria-pressed="false">Mute</button>
+<button type="button" id="pause">Pause</button>
+</header>
+<main>
+<div class="stage" style="--ratio:1.875">
+<canvas width="1200" height="640" tabindex="0" aria-label="Slipstream game screen"></canvas>
+<div class="menu"></div>
+</div>
+<div class="touch" role="group" aria-label="Touch controls"><div><button type="button" data-key="KeyA" aria-label="Player one left">&#9664;</button><button type="button" data-key="KeyD" aria-label="Player one right">&#9654;</button></div><div><button type="button" data-key="KeyW" aria-label="Player one boost">Boost</button></div></div>
+<div class="about">
+<p>Player one: <b>A D</b> steer, <b>W</b> boosts. Player two: <b>&larr; &rarr;</b> steer, <b>&uarr;</b> boosts. <b>P</b> pauses.</p>
+<p>Drive into the short trail behind the other craft to win. The boost only starts from a full bar and then runs until it is empty or you let go. The faster you win, the better the score.</p>
+<p>The original is for two people on one keyboard. The computer opponent, the map and the pointer to the other craft are additions of this port.</p>
+<p>Browser port of <a href="https://github.com/FilippoL/MultiplayerTron">MultiplayerTron</a>. The code and all the graphics here are new; no art or sound from the original is used. Scores stay in your browser.</p>
+</div>
+</main>
+<script src="/play/shell.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

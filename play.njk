@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Play - Filippo Libardi
+description: Games and small tools by Filippo Libardi that run in the browser, some original and some ported from C++, C# and Python.
+permalink: /play/
+section: Play
+sectionUrl: /play/
+---
+{% from "partials/row.njk" import row %}
+<h1 class="sr">Play</h1>
+<p class="list-note">Most of these are very old: student work and game jam leftovers, some of them ten years old. Open one for its story, or press the button to run it.</p>
+<ul class="list">
+{% for p in play %}
+{{ row({ url: "/play/" + p.slug + "/about/", launch: "/play/" + p.slug + "/", title: p.title, text: p.description, meta: [p.topics | join(" / "), p.year, "Original project" if p.kind == "Original" else "Browser port, new code and art"], slug: p.slug, image: "/images/play/" + p.slug + ".jpg", action: "Play" if p.topics[0] == "Game" else "Open", links: [{ url: p.repo, label: "Source of the original" if p.kind == "Port" else "Source" }] }, loop.index0) }}
+{% endfor %}
+</ul>
